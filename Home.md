@@ -2,18 +2,11 @@
 # Bezoz Interstellar Travel Wiki - Buche eine Reise ins Weltall  
 
 ## Teammitglieder  
-- Felix  
-- Elena  
-- Marco  
-- Helena  
-- Tim  
-
-## Projektstatus  
-**Stand: 28.03.2025**  
-- Kreative Ideensammlung abgeschlossen  
-
-## Projektplan  
-![D0B1A11D-33C5-484D-983F-E5AB254AA44D](https://github.com/user-attachments/assets/a53ccf2b-7a05-47a3-8e86-1c01f108aca8)  
+- Product Owner - Helena  
+- Scrum Master - Marco   
+- Frontend Developer - Felix  
+- UX/UI Designer - Tim  
+- Content Creator/Copywriter - Elena   
 
 ## Probleme und Ziele  
 
@@ -58,12 +51,40 @@
 - **Unsicherheit:** Erwartet vollständige Informationen zu Sicherheit und Abläufen  
 - **Mangelnde Unterstützung:** Erfordert erstklassigen Kundenservice  
 
-## Prozessablauf  
-1. Reise suchen  
-2. Reise auswählen  
-3. Anmeldung und persönliche Daten eingeben  
-4. Basis-Gesundheitscheck durchführen  
-5. Optionale Add-Ons hinzufügen  
-6. Nutzungsbedingungen akzeptieren  
-7. Bezahlung abschließen  
-8. Bestellübersicht erhalten  
+# Projektdokumentation: Weltraumticket-Buchungsprozess
+
+## BPMN-Diagramme (Signavio)
+In diesem Abschnitt findest du Geschäftsprozessmodelle des Buchungssystems in BPMN mit Signavio. Diese Diagramme bieten einen detaillierten Überblick über die Nutzerreise sowie die Backend-Abläufe, insbesondere den Buchungsprozess für Weltraumtickets – vom ersten Ticketkauf bis hin zur Zahlungsabwicklung.
+
+## UI-Mockups
+Hier findest du hochaufgelöste UI-Mockups der Weboberfläche des Weltraumbuchungssystems. Die Mockups beinhalten die Landingpage, den gesamten Buchungsprozess sowie den Mitgliederbereich, in dem Nutzer ihre Buchungen verwalten und ihre Reisepläne einsehen können.
+
+## Technische Dokumentation inkl. Coverage Report
+Dieser Abschnitt beschreibt die Systemarchitektur, APIs, Datenflüsse und enthält einen Coverage Report, der zeigt, welche Codebereiche getestet wurden. Der Fokus liegt auf der Implementierung des Bezahlprozesses für die Weltraumreise, um sicherzustellen, dass alle Transaktionen sicher und effizient abgewickelt werden.
+
+## Endnutzer-Dokumentation
+Ein umfassender Guide für Endnutzer zur Nutzung der Buchungsplattform. Der Guide enthält Screenshots und Hinweise zur Fehlerbehebung, damit Kunden den Buchungsprozess für Weltraumreisen problemlos durchführen können.
+
+## Präsentationsfolien und Demoskript
+Dieser Abschnitt enthält die Präsentationsfolien unseres Teams sowie ein Demoskript, das dir ermöglicht, das Szenario der Weltraumticketbuchung vorzuführen und die wichtigsten Features der Plattform zu zeigen.
+
+---
+
+## Noch Fragen offen?
+Bitte kontaktiere uns direkt bei weiteren Fragen:
+
+---
+
+# Coding
+
+## Code finden und Dateistruktur verstehen
+In diesem Abschnitt erklären wir, wo sich der Code im Repository befindet, wie die Ordnerstruktur aussieht und wie man sich als Entwickler im Projekt zurechtfindet. Der Schwerpunkt liegt auf den Bereichen, die den Bezahlprozess betreffen.
+
+---
+## Unser Scope
+
+| Scope       | In Scope                                                                                                                                         | Out of Scope                                                                                                                                                                 |
+|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Anmeldeprozess   | UI/Views, Controller, Client-seitige Logik, Verarbeitung ein- und ausgehender API-Aufrufe  <br> Server-seitige Request-Verarbeitung, Login und Session-Handling | –                                                                                                                                                                             |
+| Bezahlprozess    | Implementierung der Zahlungsabwicklung für Weltraumtickets  <br> UI/Views für den Buchungsprozess und Mitgliederbereich                              | –                                                                                                                                                                             |
+| Sonstiges        | –                                                                                                                                                | Programm-Container mit Sidebar, aber ohne Inhalt <br> Alle anderen Programmteile, die nicht direkt mit der Buchung und Bezahlung von Weltraumtickets zu tun haben, sind außerhalb des Scopes und höchstens gemockt. |
