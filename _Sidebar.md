@@ -5,4 +5,5 @@
   - [Coding](Coding)
 
 - [Zielgruppe](Zielgruppe)
+  - [Persona: Max von Hohenstein](Persona-Max-von-Hohenstein)
 - [Projektdokumentation](Projektdokumentation)
