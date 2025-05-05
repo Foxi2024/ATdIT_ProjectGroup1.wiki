@@ -1,22 +1,17 @@
 - [Home](Home)
-  - [Teammitglieder](Teammitglieder)
-  - [Probleme und Ziele](Probleme-und-Ziele)
-  - [Lösungen und Verbesserungspotential](Lösungen-und-Verbesserungspotential)
-  - [Coding](Coding)
-
-- [Zielgruppe](Zielgruppe)
-  - [Persona: Max von Hohenstein](Persona-Max-von-Hohenstein)
-- [Projektdokumentation](Projektdokumentation)
-  - [BPMN-Diagramme (Signavio)](BPMN-Diagramme-Signavio)
-  - [UI-Mockups](UI-Mockups)
-  - [Technische Dokumentation inkl. Coverage Report](Technische-Dokumentation)
-  - [Endnutzer-Dokumentation](Endnutzer-Dokumentation)
-  - [Präsentationsfolien](Präsentationsfolien)
-  - [Demoskript](Demoskript)
-  - [Noch Fragen offen?](Noch-Fragen-offen)
-
-- [Home](Home)
   - Teammitglieder
   - Probleme und Ziele
   - Lösungen und Verbesserungspotential
   - Coding
+
+- [Zielgruppe](Zielgruppe)
+  - Persona: Max von Hohenstein
+
+- [Projektdokumentation](Projektdokumentation)
+  - BPMN-Diagramme (Signavio)
+  - UI-Mockups
+  - Technische Dokumentation inkl. Coverage Report
+  - Endnutzer-Dokumentation
+  - Präsentationsfolien
+  - Demoskript
+  - Noch Fragen offen?
