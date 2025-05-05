@@ -1,5 +1,5 @@
 
-# Bezoz Interstellar Travel Wiki - Buche eine Reise ins Weltall  
+# Bezoz Luna Voyage Wiki - Buche eine Reise ins Weltall  
 
 ## Teammitglieder  
 - Product Owner - Helena  
@@ -70,7 +70,7 @@ Dieser Abschnitt enthält die Präsentationsfolien unseres Teams sowie ein Demos
 
 
 ## Noch Fragen offen?
-Bitte kontaktiere uns direkt bei weiteren Fragen:
+Bitte kontaktiere uns direkt bei weiteren Fragen: [FelixEmilWilhelm.Raffel@studmail.hwg-lu.de](mailto:FelixEmilWilhelm.Raffel@studmail.hwg-lu.de), [Marco.Fuchs@studmail.hwg-lu.de](mailto:Marco.Fuchs@studmail.hwg-lu.de), [TimJoerg.Schmitt@studmail.hwg-lu.de](mailto:TimJoerg.Schmitt@studmail.hwg-lu.de), [Helena.Fuhrmann@studmail.hwg-lu.de](mailto:Helena.Fuhrmann@studmail.hwg-lu.de), [Elena.Herrscher@studmail.hwg-lu.de](mailto:Elena.Herrscher@studmail.hwg-lu.de)
 
 
 # Coding
@@ -78,11 +78,11 @@ Bitte kontaktiere uns direkt bei weiteren Fragen:
 ## Code finden und Dateistruktur verstehen
 In diesem Abschnitt erklären wir, wo sich der Code im Repository befindet, wie die Ordnerstruktur aussieht und wie man sich als Entwickler im Projekt zurechtfindet. Der Schwerpunkt liegt auf den Bereichen, die den Bezahlprozess betreffen.
 
----
+
 ## Unser Scope
 
 | Scope       | In Scope                                                                                                                                         | Out of Scope                                                                                                                                                                 |
 |------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| |  | –                                                                                                                                                                             |
-| |  | –                                                                                                                                                                             |
-|    | –                                                                                                                                                | |
+| |  |                                                                                                                                                                            |
+| |  |                                                                                                                                                                             |
+|    |                                                                                                                                                | |
