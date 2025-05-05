@@ -51,7 +51,7 @@
 - **Unsicherheit:** Erwartet vollständige Informationen zu Sicherheit und Abläufen  
 - **Mangelnde Unterstützung:** Erfordert erstklassigen Kundenservice  
 
-# Projektdokumentation: Weltraumticket-Buchungsprozess
+# Projektdokumentation
 
 ## BPMN-Diagramme (Signavio)
 In diesem Abschnitt findest du Geschäftsprozessmodelle des Buchungssystems in BPMN mit Signavio. Diese Diagramme bieten einen detaillierten Überblick über die Nutzerreise sowie die Backend-Abläufe, insbesondere den Buchungsprozess für Weltraumtickets – vom ersten Ticketkauf bis hin zur Zahlungsabwicklung.
@@ -68,12 +68,10 @@ Ein umfassender Guide für Endnutzer zur Nutzung der Buchungsplattform. Der Guid
 ## Präsentationsfolien und Demoskript
 Dieser Abschnitt enthält die Präsentationsfolien unseres Teams sowie ein Demoskript, das dir ermöglicht, das Szenario der Weltraumticketbuchung vorzuführen und die wichtigsten Features der Plattform zu zeigen.
 
----
 
 ## Noch Fragen offen?
 Bitte kontaktiere uns direkt bei weiteren Fragen:
 
----
 
 # Coding
 
@@ -85,6 +83,6 @@ In diesem Abschnitt erklären wir, wo sich der Code im Repository befindet, wie 
 
 | Scope       | In Scope                                                                                                                                         | Out of Scope                                                                                                                                                                 |
 |------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Anmeldeprozess   | UI/Views, Controller, Client-seitige Logik, Verarbeitung ein- und ausgehender API-Aufrufe  <br> Server-seitige Request-Verarbeitung, Login und Session-Handling | –                                                                                                                                                                             |
+|    |  | –                                                                                                                                                                             |
 | Bezahlprozess    | Implementierung der Zahlungsabwicklung für Weltraumtickets  <br> UI/Views für den Buchungsprozess und Mitgliederbereich                              | –                                                                                                                                                                             |
 | Sonstiges        | –                                                                                                                                                | Programm-Container mit Sidebar, aber ohne Inhalt <br> Alle anderen Programmteile, die nicht direkt mit der Buchung und Bezahlung von Weltraumtickets zu tun haben, sind außerhalb des Scopes und höchstens gemockt. |
