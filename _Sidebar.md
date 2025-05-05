@@ -1,13 +1,13 @@
-- [Home](Home)
+### [Home](Home)
   - Teammitglieder
   - Probleme und Ziele
   - Lösungen und Verbesserungspotential
   - Coding
 
-- [Zielgruppe](Zielgruppe)
+### [Zielgruppe](Zielgruppe)
   - Persona: Max von Hohenstein
 
-- [Projektdokumentation](Projektdokumentation)
+### [Projektdokumentation](Projektdokumentation)
   - BPMN-Diagramme (Signavio)
   - UI-Mockups
   - Technische Dokumentation inkl. Coverage Report
