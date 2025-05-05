@@ -1,5 +1,5 @@
 
-# Bezoz Luna Voyage Wiki - Buche eine Reise ins Weltall  
+# Bezoz Interstellar Travel Wiki - Buche eine Reise ins Weltall  
 
 ## Teammitglieder  
 - Product Owner - Helena  
