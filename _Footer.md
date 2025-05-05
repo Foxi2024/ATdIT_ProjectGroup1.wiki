@@ -1,2 +1,1 @@
-[Zurück zur Startseite](Home)
-[Zurück zur Projektübersicht](../)
+[Zurück zur Startseite](../)
