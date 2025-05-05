@@ -1,5 +1,3 @@
-## Projektdokumentation
-
 ### BPMN-Diagramme (Signavio)
 In diesem Abschnitt findest du Geschäftsprozessmodelle des Buchungssystems in BPMN mit Signavio. Diese Diagramme bieten einen detaillierten Überblick über die Nutzerreise sowie die Backend-Abläufe, insbesondere den Buchungsprozess für Weltraumtickets – vom ersten Ticketkauf bis hin zur Zahlungsabwicklung.
 
