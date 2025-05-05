@@ -1,6 +1,4 @@
-## Zielgruppe  
-
-### Persona: Max von Hohenstein  
+ ### Persona: Max von Hohenstein  
 - **Alter:** 45  
 - **Beruf:** CEO und Gründer einer großen Tech-Firma  
 - **Reisegrund:** Prestige  
