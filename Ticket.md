@@ -1,1 +1,1 @@
-<img width="534" alt="Bildschirmfoto 2025-05-08 um 21 11 55" src="https://github.com/user-attachments/assets/3fdc8338-54af-4049-8905-502ce53acf91" />
+<img width="536" alt="Bildschirmfoto 2025-05-10 um 19 48 54" src="https://github.com/user-attachments/assets/3138ebd3-c69f-4eaf-a7df-3925475e797d" />
