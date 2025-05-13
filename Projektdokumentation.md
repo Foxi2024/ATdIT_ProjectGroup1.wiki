@@ -15,4 +15,4 @@ Dieser Abschnitt enthält die Präsentationsfolien unseres Teams sowie ein Demos
 
 
 ### Noch Fragen offen?
-Bitte kontaktiere uns direkt bei weiteren Fragen: [FelixEmilWilhelm.Raffel@studmail.hwg-lu.de](mailto:FelixEmilWilhelm.Raffel@studmail.hwg-lu.de), [Marco.Fuchs@studmail.hwg-lu.de](mailto:Marco.Fuchs@studmail.hwg-lu.de), [TimJoerg.Schmitt@studmail.hwg-lu.de](mailto:TimJoerg.Schmitt@studmail.hwg-lu.de), [Helena.Fuhrmann@studmail.hwg-lu.de](mailto:Helena.Fuhrmann@studmail.hwg-lu.de), [Elena.Herrscher@studmail.hwg-lu.de](mailto:Elena.Herrscher@studmail.hwg-lu.de)
+Falls sie noch weitere Fragen haben oder zusätzliche Informationen benötigst, zögere bitte nicht, uns direkt zu kontaktieren. Sie können uns jederzeit über Microsoft Teams erreichen oder uns eine E-Mail senden. 
