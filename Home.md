@@ -29,16 +29,3 @@
 - **Tools zur Marktanalyse:** Effizientere Auswertung von Kundenwünschen und Trends  
 - **Interaktiver Buchungsprozess:** Geführt durch Entertainer oder Fachpersonal  
 
-## Coding
-
-### Code finden und Dateistruktur verstehen
-In diesem Abschnitt erklären wir, wo sich der Code im Repository befindet, wie die Ordnerstruktur aussieht und wie man sich als Entwickler im Projekt zurechtfindet. Der Schwerpunkt liegt auf den Bereichen, die den Bezahlprozess betreffen.
-
-
-### Unser Scope
-
-| Scope       | In Scope                                                                                                                                         | Out of Scope                                                                                                                                                                 |
-|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| |  |                                                                                                                                                                            |
-| |  |                                                                                                                                                                             |
-|    |                                                                                                                                                | |
