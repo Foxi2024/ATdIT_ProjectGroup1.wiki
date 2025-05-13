@@ -5,7 +5,12 @@
   - Coding
 
 ### [Zielgruppe](Zielgruppe)
-  - Persona: Max von Hohenstein
+  - Persona: Victor Blackwell – Der Luxusreisende
+  - Persona: Verena Neumann – Die Unternehmensführerin
+  - Persona: Alina Laurens – Content Creator 
+  - Persona: Emilia Weber – Die engagierte Accountant
+  - Persona: Tobi Becker – Freundlicher Customer Service
+
 
 ### [Projektdokumentation](Projektdokumentation)
   - BPMN-Diagramme (Signavio)
