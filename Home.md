@@ -1,5 +1,5 @@
 
-# Bezoz Interstellar Travel Wiki - Buche eine Reise ins Weltall  
+# Nexstar Travel - Wiki 
 
 ## Teammitglieder  
 - Product Owner - Helena  
