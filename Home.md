@@ -4,7 +4,7 @@
 ## Teammitglieder  
 - Product Owner - Helena  
 - Scrum Master - Marco   
-- Frontend Developer - Felix  
+- Frontend & Backend Developer - Felix  
 - UX/UI Designer - Tim  
 - Content Creator/Copywriter - Elena   
 
