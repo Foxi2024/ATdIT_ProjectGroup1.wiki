@@ -11,7 +11,7 @@ Dieser Abschnitt beschreibt die Systemarchitektur, APIs, Datenflüsse und enthä
 Ein umfassender Guide für Endnutzer zur Nutzung der Buchungsplattform. Der Guide enthält Screenshots und Hinweise zur Fehlerbehebung, damit Kunden den Buchungsprozess für Weltraumreisen problemlos durchführen können.
 
 ### Präsentationsfolien und Demoskript
-Dieser Abschnitt enthält die Präsentationsfolien unseres Teams sowie ein Demoskript, das dir ermöglicht, das Szenario der Weltraumticketbuchung vorzuführen und die wichtigsten Features der Plattform zu zeigen.
+Dieser Abschnitt enthält die Präsentationsfolien unseres Teams sowie ein Demoskript, das dir ermöglicht, das Szenario der Weltraumticketbuchungsbezahlung vorzuführen und die wichtigsten Features der Plattform zu zeigen. Sie finden unsere Präsentationsfolien [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/Abschlusspra%CC%88sentation_ATDIT2.pdf)
 
 
 ### Noch Fragen offen?
