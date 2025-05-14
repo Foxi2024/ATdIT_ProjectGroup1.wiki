@@ -4,7 +4,7 @@ In diesem Abschnitt findest du Geschäftsprozessmodelle des Buchungssystems in B
 ### UI-Mockups
 Hier findest du hochaufgelöste UI-Mockups der Weboberfläche des Weltraumbuchungssystems. Die Mockups beinhalten die Landingpage, den gesamten Buchungsprozess sowie den Mitgliederbereich, in dem Nutzer ihre Buchungen verwalten und ihre Reisepläne einsehen können.
 
-### Technische Dokumentation inkl. Coverage Report
+### Technische Dokumentation inkl. Coverage Report [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/15d2e9c919ce8d1fb0b72f0e25a6b6905002b88a/DEVELOPER.md)
 Dieser Abschnitt beschreibt die Systemarchitektur, APIs, Datenflüsse und enthält einen Coverage Report, der zeigt, welche Codebereiche getestet wurden. Der Fokus liegt auf der Implementierung des Bezahlprozesses für die Weltraumreise, um sicherzustellen, dass alle Transaktionen sicher und effizient abgewickelt werden.
 
 ### Endnutzer-Dokumentation
