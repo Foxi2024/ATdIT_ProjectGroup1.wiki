@@ -23,7 +23,7 @@ Sie finden die BPMN-Diagramme hier(PDF) hier(Signavio)
 
 
 ### UI-Mockups
-Hier findest du hochaufgelöste UI-Mockups der Weboberfläche des Weltraumbuchungssystems. Die Mockups beinhalten die Landingpage, und den gesamten Buchungsprozess, sowie die Reservierung. [hier](https://www.figma.com/proto/pkYatkbUPM1n6NZSAYW3Br/ATdIT2_Group_1?node-id=0-1&t=Z57ExY8wBI1yUqRK-1)
+[Hier](https://www.figma.com/proto/pkYatkbUPM1n6NZSAYW3Br/ATdIT2_Group_1?node-id=0-1&t=Z57ExY8wBI1yUqRK-1) findest du hochaufgelöste UI-Mockups der Weboberfläche des Weltraumbuchungssystems. Die Mockups beinhalten die Landingpage, und den gesamten Buchungsprozess, sowie die Reservierung. 
 
 ### Technische Dokumentation inkl. Coverage Report 
 Dieser Abschnitt beschreibt die Systemarchitektur, APIs, Datenflüsse und enthält einen Coverage Report, der zeigt, welche Codebereiche getestet wurden. Der Fokus liegt auf der Implementierung des Bezahlprozesses für die Weltraumreise, um sicherzustellen, dass alle Transaktionen sicher und effizient abgewickelt werden. Sie finden die technische Doku [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/c5b4715d43c393c54e981b22979c303e429996e9/DEVELOPER_DOC.md)
