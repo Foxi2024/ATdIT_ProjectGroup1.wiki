@@ -13,7 +13,7 @@
 
 
 ### [Projektdokumentation](Projektdokumentation)
-  - BPMN-Diagramme (Signavio)
+  - BPMN-Diagramme
   - UI-Mockups
   - Technische Dokumentation inkl. Coverage Report
   - Endnutzer-Dokumentation
