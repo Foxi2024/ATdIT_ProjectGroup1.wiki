@@ -2,24 +2,24 @@
 In diesem Abschnitt finden Sie Geschäftsprozessmodelle des Buchungssystems in BPMN mit Signavio. Diese Diagramme bieten einen detaillierten Überblick über die Nutzerreise sowie die Backend-Abläufe, insbesondere den Buchungsprozess für Weltraumtickets – vom ersten Ticketkauf bis hin zur Zahlungsabwicklung. 
 
 **Erklärungen zum Detaillierungsgrad:**
-Der Gesamtprozess mit den Anbindungen zu vor- und nachgelagerten Schritten wurde in einer grobgranularen Darstellung modelliert. Diesen Prozess finden Sie hier.
+Der Gesamtprozess mit den Anbindungen zu vor- und nachgelagerten Schritten wurde in einer grobgranularen Darstellung modelliert. Diesen Prozess finden Sie [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/Geamtprozess.pdf).
+
 Des Weiteren haben wir drei zentrale Schritte des Buchungsprozesses als detaillierte Unterprozesse modelliert:
 
 **Personalisierung:**
-In diesem Prozessabschnitt kann der Kunde seine Reise durch die Auswahl verschiedenster Optionen personalisieren. Wir haben diesen Schritt detailliert dargestellt, um die Vielfältigkeit des Angebots und der Kundenoptionen zu verdeutlichen. Dabei haben wir uns auf die wesentlichen Auswahlmöglichkeiten konzentriert, um die Struktur zu wahren.
+In diesem Prozessabschnitt kann der Kunde seine Reise durch die Auswahl verschiedenster Optionen personalisieren. Wir haben diesen Schritt detailliert dargestellt, um die Vielfältigkeit des Angebots und der Kundenoptionen zu verdeutlichen. Dabei haben wir uns auf die wesentlichen Auswahlmöglichkeiten konzentriert, um die Struktur zu wahren. Sie finden die technische Dokumentation zur Personalisierung [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/Personalisierung.pdf).
 
 **Reservierung:**
-Dieser Prozess wurde bewusst ausführlich, aber weniger detailliert abgebildet, da er in seiner Struktur standardisierter verläuft als die Personalisierung. Der Kunde hat an bestimmten Punkten die Möglichkeit, eine Übersicht seiner Auswahl einzusehen und diese zu bearbeiten. Allerdings wurden diese Rücksprungmöglichkeiten nicht im Detail visualisiert – sie sind jedoch selbstverständlich im System vorgesehen. Den Reservierungsunterprozess finden Sie hier.
+Dieser Prozess wurde bewusst ausführlich, aber weniger detailliert abgebildet, da er in seiner Struktur standardisierter verläuft als die Personalisierung. Der Kunde hat an bestimmten Punkten die Möglichkeit, eine Übersicht seiner Auswahl einzusehen und diese zu bearbeiten. Allerdings wurden diese Rücksprungmöglichkeiten nicht im Detail visualisiert – sie sind jedoch selbstverständlich im System vorgesehen. Den Reservierungsunterprozess finden Sie [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/Reservierung.pdf).
 
 **Finanzierungsprozess:**
-Der Finanzierungsprozess wurde sehr detailliert dargestellt, da hier verschiedene Zahlungsarten und Bonitätsprüfungen aufeinander abgestimmt werden mussten. Dieser Prozess stellt den zentralen Abschluss des Buchungsvorgangs dar und ist daher in einer klar strukturierten Abfolge modelliert. Den Finanzierungsunterprozess finden Sie hier.
+Der Finanzierungsprozess wurde sehr detailliert dargestellt, da hier verschiedene Zahlungsarten und Bonitätsprüfungen aufeinander abgestimmt werden mussten. Dieser Prozess stellt den zentralen Abschluss des Buchungsvorgangs dar und ist daher in einer klar strukturierten Abfolge modelliert. Den Finanzierungsunterprozess finden Sie [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/Finanzierungsprozess.pdf).
 
 **Rücksprungmöglichkeiten:**
 Um die Übersichtlichkeit zu wahren, haben wir auf die explizite Darstellung von „einfachen“ Rücksprungmöglichkeiten verzichtet. Diese sind jedoch selbstverständlich im System vorgesehen.
 
 **In den BPMN-Diagrammen gilt:** Alle orange markierten Elemente sind nicht implementiert, während die gelb markierten Bestandteile von uns umgesetzt wurden.
 
-Sie finden die BPMN-Diagramme hier(PDF) hier(Signavio)
 
 
 ### UI-Mockups
