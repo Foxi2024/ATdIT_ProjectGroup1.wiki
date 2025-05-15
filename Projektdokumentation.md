@@ -13,12 +13,10 @@ In diesem Prozessabschnitt kann der Kunde seine Reise durch die Auswahl verschie
 Dieser Prozess wurde bewusst ausführlich, aber weniger detailliert abgebildet, da er in seiner Struktur standardisierter verläuft als die Personalisierung. Der Kunde hat an bestimmten Punkten die Möglichkeit, eine Übersicht seiner Auswahl einzusehen und diese zu bearbeiten. Allerdings wurden diese Rücksprungmöglichkeiten nicht im Detail visualisiert – sie sind jedoch selbstverständlich im System vorgesehen. Den Reservierungsunterprozess finden Sie [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/Reservierung.pdf).
 
 **Finanzierungsprozess:**
-Der Finanzierungsprozess wurde sehr detailliert dargestellt, da hier verschiedene Zahlungsarten und Bonitätsprüfungen aufeinander abgestimmt werden mussten. Dieser Prozess stellt den zentralen Abschluss des Buchungsvorgangs dar und ist daher in einer klar strukturierten Abfolge modelliert. Den Finanzierungsunterprozess finden Sie [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/Finanzierungsprozess.pdf).
+Der Finanzierungsprozess wurde sehr detailliert dargestellt, da hier verschiedene Zahlungsarten und Bonitätsprüfungen aufeinander abgestimmt werden mussten. Dieser Prozess stellt den zentralen Abschluss des Buchungsvorgangs dar und ist daher in einer klar strukturierten Abfolge modelliert. In den BPMN-Diagrammen gilt: Alle orange markierten Elemente sind nicht implementiert, während die gelb markierten Bestandteile von uns umgesetzt wurden. Den Finanzierungsunterprozess finden Sie [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/Finanzierungsprozess.pdf).
 
 **Rücksprungmöglichkeiten:**
 Um die Übersichtlichkeit zu wahren, haben wir auf die explizite Darstellung von „einfachen“ Rücksprungmöglichkeiten verzichtet. Diese sind jedoch selbstverständlich im System vorgesehen.
-
-**In den BPMN-Diagrammen gilt:** Alle orange markierten Elemente sind nicht implementiert, während die gelb markierten Bestandteile von uns umgesetzt wurden.
 
 
 
