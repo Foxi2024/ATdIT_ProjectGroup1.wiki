@@ -21,16 +21,16 @@ Um die Übersichtlichkeit zu wahren, haben wir auf die explizite Darstellung von
 
 
 ### UI-Mockups
-[Hier](https://www.figma.com/proto/pkYatkbUPM1n6NZSAYW3Br/ATdIT2_Group_1?node-id=0-1&t=Z57ExY8wBI1yUqRK-1) findest du hochaufgelöste UI-Mockups der Weboberfläche des Weltraumbuchungssystems. Die Mockups beinhalten die Landingpage, und den gesamten Buchungsprozess, sowie die Reservierung. 
+[Hier](https://www.figma.com/proto/pkYatkbUPM1n6NZSAYW3Br/ATdIT2_Group_1?node-id=0-1&t=Z57ExY8wBI1yUqRK-1) finden Sie hochaufgelöste UI-Mockups der Weboberfläche des Weltraumbuchungssystems. Die Mockups beinhalten die Landingpage, und den gesamten Buchungsprozess, sowie die Reservierung. 
 
 ### Technische Dokumentation inkl. Coverage Report 
-Dieser Abschnitt beschreibt die Systemarchitektur, APIs, Datenflüsse und enthält einen Coverage Report, der zeigt, welche Codebereiche getestet wurden. Der Fokus liegt auf der Implementierung des Bezahlprozesses für die Weltraumreise, um sicherzustellen, dass alle Transaktionen sicher und effizient abgewickelt werden. Sie finden die technische Doku [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/c5b4715d43c393c54e981b22979c303e429996e9/DEVELOPER_DOC.md)
+Dieser Abschnitt beschreibt die Systemarchitektur, APIs, Datenflüsse und enthält einen Coverage Report, der zeigt, welche Codebereiche getestet wurden. Der Fokus liegt auf der Implementierung des Bezahlprozesses für die Weltraumreise, um sicherzustellen, dass alle Transaktionen sicher und effizient abgewickelt werden. Sie finden die technische Doku [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/c5b4715d43c393c54e981b22979c303e429996e9/DEVELOPER_DOC.md).
 
 ### Endnutzer-Dokumentation
-Ein umfassender Guide für Endnutzer zur Nutzung der Buchungsplattform. Der Guide enthält Screenshots und Hinweise zur Fehlerbehebung, damit Kunden den Buchungsprozess für Weltraumreisen problemlos durchführen können.
+Ein umfassender Guide für Endnutzer zur Nutzung der Buchungsplattform. Der Guide enthält Screenshots und Hinweise zur Fehlerbehebung, damit Kunden den Buchungsprozess für Weltraumreisen problemlos durchführen können. Sie finden die End-user-Dokumentation [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/Geamtprozess.pdf).
 
 ### Präsentationsfolien und Demoskript
-Dieser Abschnitt enthält die Präsentationsfolien unseres Teams sowie ein Demoskript, das dir ermöglicht, das Szenario der Weltraumticketbuchungsbezahlung vorzuführen und die wichtigsten Features der Plattform zu zeigen. Sie finden unsere Präsentationsfolien [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/Abschlusspra%CC%88sentation_ATDIT2.pdf)
+Dieser Abschnitt enthält die Präsentationsfolien unseres Teams sowie ein Demoskript, das dir ermöglicht, das Szenario der Weltraumticketbuchungsbezahlung vorzuführen und die wichtigsten Features der Plattform zu zeigen. Sie finden unsere Präsentationsfolien [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/Abschlusspra%CC%88sentation_ATDIT2.pdf).
 
 
 ### Noch Fragen offen?
