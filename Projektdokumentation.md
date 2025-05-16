@@ -27,7 +27,7 @@ Um die Übersichtlichkeit zu wahren, haben wir auf die explizite Darstellung von
 Dieser Abschnitt beschreibt die Systemarchitektur, APIs, Datenflüsse und enthält einen Coverage Report, der zeigt, welche Codebereiche getestet wurden. Der Fokus liegt auf der Implementierung des Bezahlprozesses für die Weltraumreise, um sicherzustellen, dass alle Transaktionen sicher und effizient abgewickelt werden. Sie finden die technische Doku [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/documents/DEVELOPER_DOC.md).
 
 ### Endnutzer-Dokumentation
-Ein umfassender Guide für Endnutzer zur Nutzung der Buchungsplattform. Der Guide enthält Screenshots und Hinweise zur Fehlerbehebung, damit Kunden den Buchungsprozess für Weltraumreisen problemlos durchführen können. Sie finden die End-user-Dokumentation [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/End-user-Dokumentation.pdf).
+Ein umfassender Guide für Endnutzer zur Nutzung der Buchungsplattform. Der Guide enthält Screenshots und Hinweise zur Fehlerbehebung, damit Kunden den Buchungsprozess für Weltraumreisen problemlos durchführen können. Sie finden die End-user-Dokumentation [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/documents/End-user-Dokumentation.pdf).
 
 ### Präsentationsfolien
 Dieser Abschnitt enthält die Präsentationsfolien unseres Teams. Sie finden unsere Präsentationsfolien [hier](https://github.com/Foxi2024/ATdIT_ProjectGroup1/blob/main/documents/Abschlusspr%C3%A4sentation_ATDIT2.pdf).
